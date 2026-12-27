@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#f6f1e8">
+  <title>Their Own Words: Family Memoir Edition</title>
+  <style>
+    :root {
+      --ink: #2c241f;
+      --paper: #f6f1e8;
+      --card: #fbf8f2;
+      --muted: #5c534c;
+      --line: #e3d6c6;
+      --accent: #7a3126;
+      --accent-soft: #f3e4d8;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, "Noto Serif", serif;
+      font-size: 1.0625rem;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .wrap { max-width: 44rem; margin: 0 auto; padding: 0 20px; }
+    header.hero { padding: 40px 0 36px; border-bottom: 1px solid var(--line); }
+    .eyebrow {
+      margin: 0 0 14px;
+      color: var(--accent);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 0 0 18px;
+      font-size: 2rem;
+      line-height: 1.18;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+    .lede { margin: 0 0 26px; font-size: 1.125rem; color: #3d342e; }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fffaf6;
+      text-decoration: none;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 600;
+      font-size: 1rem;
+      line-height: 1.3;
+      padding: 14px 22px;
+      border-radius: 999px;
+      border: 0;
+    }
+    .btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    .hero-note, .small {
+      margin: 12px 0 0;
+      color: var(--muted);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 0.9rem;
+    }
+    section { padding: 34px 0; border-bottom: 1px solid var(--line); }
+    h2 { margin: 0 0 14px; font-size: 1.5rem; line-height: 1.25; font-weight: 600; }
+    p { margin: 0 0 12px; }
+    p:last-child { margin-bottom: 0; }
+    ul.plain { margin: 0; padding: 0; list-style: none; }
+    ul.plain li { position: relative; padding: 0 0 12px 26px; }
+    ul.plain li:last-child { padding-bottom: 0; }
+    ul.plain li::before {
+      content: "";
+      position: absolute;
+      left: 4px;
+      top: 0.62em;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+    ol.steps { margin: 0; padding: 0; list-style: none; counter-reset: step; }
+    ol.steps li {
+      counter-increment: step;
+      position: relative;
+      padding: 0 0 22px 52px;
+    }
+    ol.steps li:last-child { padding-bottom: 0; }
+    ol.steps li::before {
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    ol.steps h3 { margin: 4px 0 4px; font-size: 1.125rem; line-height: 1.3; font-weight: 600; }
+    ol.steps p { margin: 0; }
+    .promise {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 22px 20px;
+    }
+    .promise h3 { margin: 0 0 6px; font-size: 1.1rem; font-weight: 600; }
+    .promise h3 + p { margin-bottom: 16px; }
+    .price {
+      font-size: 2.1rem;
+      font-weight: 600;
+      line-height: 1.1;
+      margin: 0 0 8px;
+      color: var(--accent);
+    }
+    .places {
+      display: flex;
+      gap: 8px;
+      margin: 0 0 14px;
+    }
+    .places span {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      border: 2px solid var(--accent);
+      background: transparent;
+    }
+    .privacy-note {
+      border-left: 3px solid var(--accent);
+      padding: 2px 0 2px 16px;
+    }
+    .preview {
+      background: var(--card);
+      border: 1px dashed #c9b59f;
+      border-radius: 14px;
+      padding: 20px 18px;
+      margin-top: 16px;
+    }
+    .preview-label {
+      display: inline-block;
+      margin: 0 0 14px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .field { margin: 0 0 16px; }
+    .field label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+    .req { color: var(--muted); font-weight: 400; font-size: 0.9rem; }
+    .help {
+      margin: 0 0 6px;
+      color: var(--muted);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 0.88rem;
+    }
+    .field input, .field textarea, .field select {
+      width: 100%;
+      font: inherit;
+      color: var(--ink);
+      background: #fff;
+      border: 1px solid #d5c4b1;
+      border-radius: 8px;
+      padding: 10px 12px;
+      min-height: 46px;
+    }
+    .field textarea { min-height: 96px; resize: none; }
+    .field input:disabled, .field textarea:disabled, .field select:disabled { opacity: 1; color: var(--muted); background: #f7f3ec; }
+    .fake-btn {
+      display: inline-block;
+      background: #b9a89a;
+      color: #fffaf6;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 600;
+      padding: 12px 20px;
+      border-radius: 999px;
+      border: 0;
+    }
+    .callout {
+      background: var(--accent-soft);
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin: 0 0 4px;
+    }
+    footer {
+      padding: 26px 0 40px;
+      color: var(--muted);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 0.88rem;
+    }
+    @media (min-width: 720px) {
+      body { font-size: 1.125rem; }
+      header.hero { padding: 64px 0 52px; }
+      h1 { font-size: 2.75rem; }
+      .lede { font-size: 1.25rem; }
+      section { padding: 44px 0; }
+      h2 { font-size: 1.75rem; }
+      .promise { padding: 28px 30px; }
+      .preview { padding: 26px 28px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Their Own Words: Family Memoir Edition</p>
+      <h1>The memoir your family already has, ready for everyone to read on their phones, without rewriting a word.</h1>
+      <p class="lede">If a parent or grandparent left a typed memoir in a folder, a drawer or a Word document, I'll turn it into a private digital edition the whole family can read, with their words kept exactly as they wrote them.</p>
+      <a class="btn" href="#enquiry">Tell me about your family's memoir</a>
+      <p class="hero-note">Please don't send any pages until you've received the handling terms.</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="what-you-get">
+      <div class="wrap">
+        <h2>What you get</h2>
+        <ul class="plain">
+          <li>Faithful transcription of a typed or clearly printed manuscript, up to about 60,000 words or 200 pages, checked page by page. Unclear words are marked, not guessed.</li>
+          <li>A private reading website with contents and chapter navigation, for 12 months.</li>
+          <li>Copies to keep: the master text, an EPUB and a PDF.</li>
+          <li>Your opening chapter first, within 7 days of your agreed start date.</li>
+          <li>One correction round.</li>
+          <li>A Family Sharing Card for relatives, and an Unclear Passages List with page references.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="how-it-works">
+      <div class="wrap">
+        <h2>How it works</h2>
+        <ol class="steps">
+          <li>
+            <h3>Get in touch</h3>
+            <p>Send me a short message for a no-obligation chat. I'll send you the details and my client-handling terms before you share any pages.</p>
+          </li>
+          <li>
+            <h3>Send a few sample pages</h3>
+            <p>Once you're happy with the terms, send 2–3 sample pages privately as copies, scans or a Word file.</p>
+          </li>
+          <li>
+            <h3>Get a fixed price and start date</h3>
+            <p>I'll give you a fixed price between £650 and £750 and your start date. A 50% deposit in the week before you start books your place.</p>
+          </li>
+          <li>
+            <h3>See your opening chapter, then the full edition</h3>
+            <p>Read your opening chapter on your phone within 7 days of your start date. If you're happy to continue, I'll complete the full edition.</p>
+          </li>
+          <li>
+            <h3>Check it, then keep it</h3>
+            <p>Send one list of corrections and I'll put them right. The remaining 50% is due after that, and your copies are yours to keep.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="promise">
+      <div class="wrap">
+        <h2>My promise</h2>
+        <div class="promise">
+          <h3>Opening Chapter Promise</h3>
+          <p>Read your opening chapter on your phone. If you decide not to go ahead, tell me within 7 days and I'll refund your deposit in full.</p>
+          <h3>Faithful Words Promise</h3>
+          <p>After your correction round, if any wording differs from your original (apart from layout or a word marked as unclear), tell me within 14 days and I'll correct it free of charge.</p>
+          <p class="small">This doesn't affect your statutory rights.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="price">
+      <div class="wrap">
+        <h2>Price</h2>
+        <p class="price">£650–£750</p>
+        <p>Fixed in writing after I've seen a few sample pages. Half is paid in the week before your start date, and half after delivery and your correction round.</p>
+      </div>
+    </section>
+
+    <section id="pilot-places">
+      <div class="wrap">
+        <h2>Pilot places</h2>
+        <div class="places" aria-hidden="true"><span></span><span></span><span></span></div>
+        <p>I'm taking on three pilot families, one at a time. If I'm working on another edition, I'll offer you the next available start date, and nothing is due until that start is booked.</p>
+      </div>
+    </section>
+
+    <section id="privacy">
+      <div class="wrap">
+        <h2>Privacy</h2>
+        <div class="privacy-note">
+          <p>Your family's pages stay private. They are shared only as needed to prepare your edition, and are never posted publicly.</p>
+          <p>I use Grok and Gemini to read your pages and create the text, and Grok to build the edition. The text is stored in a private GitHub repository for your edition, and the reading website is hosted on Cloudflare. I check every page myself against your original.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="not-included">
+      <div class="wrap">
+        <h2>Not included</h2>
+        <p>Difficult handwriting, physical originals by post, audio, printing or binding, complex photo-heavy layouts, unlimited revisions, lifetime hosting.</p>
+      </div>
+    </section>
+
+    <section id="enquiry">
+      <div class="wrap">
+        <h2>Tell me about your family's memoir</h2>
+        <p>Leave your name, email and a short message, and I'll reply personally. Sending an enquiry doesn't commit you to anything.</p>
+        <p class="callout"><strong>Please don't send any memoir pages yet.</strong> If we go ahead, I'll send you the client-handling terms first and then arrange a private way for you to share 2–3 sample pages.</p>
+
+        <div class="preview" aria-label="Enquiry form preview">
+          <p class="preview-label">Preview only</p>
+          <p class="small" style="margin-top:0;margin-bottom:16px;">In the finished page, this preview will be replaced by a link to a Google Form. Nothing here can be submitted.</p>
+          <div class="field">
+            <label for="f-name">Your name <span class="req">(required)</span></label>
+            <input id="f-name" type="text" disabled>
+          </div>
+          <div class="field">
+            <label for="f-email">Email address <span class="req">(required)</span></label>
+            <p class="help">So I can reply to you.</p>
+            <input id="f-email" type="email" disabled>
+          </div>
+          <div class="field">
+            <label for="f-message">What would you like to know or tell me? <span class="req">(required)</span></label>
+            <p class="help">A sentence or two is plenty.</p>
+            <textarea id="f-message" disabled></textarea>
+          </div>
+          <div class="field">
+            <label for="f-type">What kind of memoir is it? <span class="req">(optional)</span></label>
+            <p class="help">This just helps me reply usefully. I'll confirm suitability later from sample pages.</p>
+            <select id="f-type" disabled>
+              <option>Choose one</option>
+              <option>Typed pages</option>
+              <option>A Word document or other digital file</option>
+              <option>A clear scan or printout</option>
+              <option>Handwritten</option>
+              <option>Not sure</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-length">Roughly how long is it? <span class="req">(optional)</span></label>
+            <p class="help">A rough idea is fine.</p>
+            <select id="f-length" disabled>
+              <option>Choose one</option>
+              <option>Up to about 200 pages</option>
+              <option>More than about 200 pages</option>
+              <option>Not sure</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-heard">How did you hear about this? <span class="req">(optional)</span></label>
+            <p class="help">For example, a friend, a family member, or a group.</p>
+            <input id="f-heard" type="text" disabled>
+          </div>
+          <p class="small">There is no file upload.</p>
+          <button class="fake-btn" type="button" disabled>Send enquiry (preview)</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">Their Own Words: Family Memoir Edition</div>
+  </footer>
+</body>
+</html>
