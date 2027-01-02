@@ -163,6 +163,69 @@
       h2 { font-size: 1.75rem; }
       .promise { padding: 28px 30px; }
     }
+
+    /* Example: extract from Norman Richards's memoir */
+    #example { padding: 30px 0; }
+    .example-intro { color: var(--muted); margin-bottom: 20px; font-size: 1rem; }
+    .example-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 24px;
+      align-items: center;
+    }
+    .example-grid figure { margin: 0; min-width: 0; }
+    .example-grid figcaption {
+      margin: 0 0 10px;
+      text-align: center;
+      color: var(--accent);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .example-scan img {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin: 0 auto;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      box-shadow: 0 4px 14px rgba(44,36,31,.08);
+    }
+    .sample-phone {
+      width: 100%;
+      max-width: 310px;
+      margin: 0 auto;
+      padding: 10px 8px 12px;
+      background: var(--ink);
+      border-radius: 30px;
+      box-shadow: 0 4px 14px rgba(44,36,31,.14);
+    }
+    .sample-screen { background: var(--card); border-radius: 22px; }
+    .sample-top {
+      padding: 12px 18px 10px;
+      border-bottom: 1px solid var(--line);
+      text-align: center;
+      color: var(--accent);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: .76rem;
+      font-weight: 600;
+    }
+    .sample-reader {
+      padding: 18px 18px 20px;
+      font-size: 1rem;
+      line-height: 1.55;
+      overflow-wrap: break-word;
+    }
+    .sample-reader p { margin: 0; }
+    .sample-reader h3 { font-size: 1.08rem; line-height: 1.3; margin: 0 0 10px; color: var(--accent); }
+    @media (min-width: 720px) {
+      #example { padding: 38px 0; }
+      #example .wrap { max-width: 56rem; }
+      .example-grid { grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: 28px; align-items: start; }
+    }
   </style>
 </head>
 <body>
@@ -176,6 +239,31 @@
   </header>
 
   <main>
+    <section id="example" aria-labelledby="example-heading">
+      <div class="wrap">
+        <h2 id="example-heading">See an example</h2>
+        <p class="example-intro">An extract from my grandad Norman's typed memoir, and the same extract as it reads on a phone.</p>
+        <div class="example-grid">
+          <figure class="example-scan">
+            <figcaption>Original typed extract</figcaption>
+            <img src="norman-york-market.jpg" width="1400" height="237" loading="lazy" decoding="async" alt="Extract from Norman Richards's typed memoir: My Recollections of my Father, describing being carried through York Market">
+          </figure>
+          <figure>
+            <figcaption>Phone reading view</figcaption>
+            <div class="sample-phone">
+              <div class="sample-screen">
+                <div class="sample-top">Norman Richards</div>
+                <div class="sample-reader">
+                  <h3>My Recollections of my Father</h3>
+                  <p>My dad was carrying me through York Market in Parliament Street, it was just before Christmas and I couldn&#x27;t have been more than 2½ years old. It was snowing and I had a little fur hat on. I was carrying our small Christmas Tree and some ladies laughed and said &quot;Look, the Spirit of Christmas&quot;.</p>
+                </div>
+              </div>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
     <section id="what-you-get">
       <div class="wrap">
         <h2>What you get</h2>
